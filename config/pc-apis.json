@@ -1,0 +1,9 @@
+[
+  {
+    "retailer": "bestbuy-api",
+    "url": "https://api.bestbuy.com/v1/products((search=gaming%20laptop)|(search=gaming%20desktop)|(search=graphics%20card)|(search=ssd))",
+    "category": "bestbuy-products",
+    "kind": "api",
+    "adapter": "bestbuy"
+  }
+]

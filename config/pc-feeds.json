@@ -1,0 +1,79 @@
+[
+  {
+    "retailer": "reddit-buildapcsales",
+    "url": "https://www.reddit.com/r/buildapcsales/new/.rss",
+    "category": "pc-deals-feed",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-gpu",
+    "url": "https://slickdeals.net/newsearch.php?q=gpu&searcharea=deals&searchin=first&rss=1",
+    "category": "gpu-deals-feed",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-ssd",
+    "url": "https://slickdeals.net/newsearch.php?q=ssd&searcharea=deals&searchin=first&rss=1",
+    "category": "ssd-deals-feed",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-gaming-laptop",
+    "url": "https://slickdeals.net/newsearch.php?q=gaming%20laptop&searcharea=deals&searchin=first&rss=1",
+    "category": "gaming-laptop-deals-feed",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-monitor",
+    "url": "https://slickdeals.net/newsearch.php?q=monitor&searcharea=deals&searchin=first&rss=1",
+    "category": "monitor-deals-feed",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-oled-monitor",
+    "url": "https://slickdeals.net/newsearch.php?q=oled%20monitor%20240hz%20360hz&searcharea=deals&searchin=first&rss=1",
+    "category": "oled-monitor-deals-feed",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-gaming-pc",
+    "url": "https://slickdeals.net/newsearch.php?q=gaming%20pc&searcharea=deals&searchin=first&rss=1",
+    "category": "gaming-pc-deals-feed",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-macbook-ipad",
+    "url": "https://slickdeals.net/newsearch.php?q=macbook%20ipad%20apple&searcharea=deals&searchin=first&rss=1",
+    "category": "apple-deals-feed",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-mini-pc",
+    "url": "https://slickdeals.net/newsearch.php?q=mini%20pc%20nuc%20beelink%20minisforum&searcharea=deals&searchin=first&rss=1",
+    "category": "mini-pc-deals-feed",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "dealnews-computers",
+    "url": "https://www.dealnews.com/c39/Computers/?rss=1",
+    "category": "computer-deals-feed",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "tomshardware-feed",
+    "url": "https://www.tomshardware.com/feeds/all",
+    "category": "pc-hardware-news-feed",
+    "kind": "feed",
+    "adapter": "rss"
+  }
+]

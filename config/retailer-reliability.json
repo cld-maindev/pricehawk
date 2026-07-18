@@ -1,0 +1,69 @@
+[
+  {
+    "retailer": "newegg",
+    "scoreAdjustment": 4,
+    "tags": ["known pc retailer", "fast liquidity"]
+  },
+  {
+    "retailer": "dell",
+    "scoreAdjustment": 4,
+    "tags": ["manufacturer direct"]
+  },
+  {
+    "retailer": "bestbuy",
+    "scoreAdjustment": 5,
+    "tags": ["store pickup friendly", "clear open-box grading"]
+  },
+  {
+    "retailer": "bestbuy-api",
+    "scoreAdjustment": 5,
+    "tags": ["api sourced", "store pickup friendly"]
+  },
+  {
+    "retailer": "microcenter",
+    "scoreAdjustment": 5,
+    "tags": ["local pickup friendly", "clear open-box grading"]
+  },
+  {
+    "retailer": "bhphoto",
+    "scoreAdjustment": 2,
+    "tags": ["specialty electronics retailer"]
+  },
+  {
+    "retailer": "adorama",
+    "scoreAdjustment": 2,
+    "tags": ["specialty electronics retailer"]
+  },
+  {
+    "retailer": "home-depot",
+    "scoreAdjustment": 3,
+    "tags": ["tool retail source"]
+  },
+  {
+    "retailer": "lowes",
+    "scoreAdjustment": 3,
+    "tags": ["tool retail source"]
+  },
+  {
+    "retailer": "amazon",
+    "scoreAdjustment": -2,
+    "tags": ["condition variance"],
+    "riskFlags": ["seller-risk"]
+  },
+  {
+    "retailer": "walmart",
+    "scoreAdjustment": -3,
+    "tags": ["marketplace variance"],
+    "riskFlags": ["seller-risk"]
+  },
+  {
+    "retailer": "slickdeals",
+    "scoreAdjustment": 0,
+    "tags": ["deal feed"]
+  },
+  {
+    "retailer": "reddit",
+    "scoreAdjustment": 0,
+    "tags": ["community feed"]
+  }
+]

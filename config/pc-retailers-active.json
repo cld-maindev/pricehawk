@@ -1,0 +1,139 @@
+[
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Desktop-Graphics-Cards/SubCategory/ID-48",
+    "category": "gpu",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Gaming-Desktops/SubCategory/ID-3742",
+    "category": "gaming-desktops",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Processors-Desktops/SubCategory/ID-343",
+    "category": "cpu",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Internal-SSDs/SubCategory/ID-636",
+    "category": "ssd",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Desktop-Memory/SubCategory/ID-147",
+    "category": "ram",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Power-Supplies/SubCategory/ID-58",
+    "category": "psu",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/LCD-LED-Monitors/SubCategory/ID-20",
+    "category": "monitors",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "walmart",
+    "url": "https://www.walmart.com/search?q=gaming+desktop",
+    "category": "gaming-desktops",
+    "selectors": {
+      "container": "[data-testid=\"item-stack\"]",
+      "title": "[data-automation-id=\"product-title\"]",
+      "price": "[data-automation-id=\"product-price\"]",
+      "originalPrice": "[data-testid=\"list-view\"]",
+      "link": "a[href*=\"/ip/\"]",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "walmart",
+    "url": "https://www.walmart.com/search?q=gaming+laptop",
+    "category": "gaming-laptops",
+    "selectors": {
+      "container": "[data-testid=\"item-stack\"]",
+      "title": "[data-automation-id=\"product-title\"]",
+      "price": "[data-automation-id=\"product-price\"]",
+      "originalPrice": "[data-testid=\"list-view\"]",
+      "link": "a[href*=\"/ip/\"]",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "dell",
+    "url": "https://www.dell.com/en-us/shop/deals/pc-and-electronics-deals",
+    "category": "computers",
+    "selectors": {
+      "container": "[data-testid=\"product-card\"], .ps-stack, .product-card",
+      "title": "h3, h2, .ps-title",
+      "price": ".ps-dell-price, [data-testid=\"price\"], .price",
+      "originalPrice": ".ps-market-price, .strike-through",
+      "link": "a",
+      "image": "img"
+    }
+  }
+]

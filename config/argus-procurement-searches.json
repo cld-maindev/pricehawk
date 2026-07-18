@@ -1,0 +1,74 @@
+[
+  {
+    "id": "camera-basic",
+    "priority": 1,
+    "slot": "camera",
+    "label": "First camera node",
+    "queries": ["tapo c500", "outdoor rtsp onvif camera", "wifi onvif outdoor camera", "tapo outdoor camera"],
+    "targetMin": 30,
+    "targetMax": 45
+  },
+  {
+    "id": "camera-upgraded",
+    "priority": 1,
+    "slot": "camera",
+    "label": "Upgraded camera node",
+    "queries": ["tapo c520ws", "tapo c520", "outdoor onvif ethernet camera", "rtsp onvif outdoor wifi camera"],
+    "targetMin": 45,
+    "targetMax": 70
+  },
+  {
+    "id": "microsd",
+    "priority": 1,
+    "slot": "microsd",
+    "label": "High-endurance microSD",
+    "queries": ["128gb high endurance microsd", "256gb high endurance microsd", "surveillance microsd card"],
+    "targetMin": 15,
+    "targetMax": 30
+  },
+  {
+    "id": "mounting-materials",
+    "priority": 1,
+    "slot": "mounting",
+    "label": "Mounting and weatherproof materials",
+    "queries": ["weatherproof junction box lot", "camera bracket u bolt lot", "outdoor electrical box cable glands", "satellite dish mount pole"],
+    "targetMin": 10,
+    "targetMax": 25
+  },
+  {
+    "id": "technic-electronics",
+    "priority": 2,
+    "slot": "technic-electronics",
+    "label": "Technic hub plus motors",
+    "queries": ["LEGO Technic hub motor lot", "Powered Up motor lot", "Technic Control+ incomplete set"],
+    "targetMin": 50,
+    "targetMax": 75
+  },
+  {
+    "id": "technic-bundle",
+    "priority": 2,
+    "slot": "technic-electronics",
+    "label": "Technic hub, motors, and useful parts",
+    "queries": ["broken app controlled LEGO Technic", "LEGO Technic hub motors gears", "LEGO robotics parts lot"],
+    "targetMin": 70,
+    "targetMax": 110
+  },
+  {
+    "id": "technic-bulk-parts",
+    "priority": 2,
+    "slot": "technic-parts",
+    "label": "Technic bulk gears axles beams",
+    "queries": ["bulk Technic gears axles beams", "LEGO Technic parts lot gears axles", "Technic liftarms pins connectors lot"],
+    "targetMin": 20,
+    "targetMax": 60
+  },
+  {
+    "id": "future-phase",
+    "priority": 3,
+    "slot": "future-phase",
+    "label": "Future ARGUS watchlist",
+    "queries": ["TP-Link EAP110 Outdoor", "TP-Link CPE210", "RTL-SDR", "Raspberry Pi", "Jetson", "thermal camera", "LiFePO4 battery"],
+    "targetMin": 1,
+    "targetMax": 999
+  }
+]

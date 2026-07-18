@@ -28,6 +28,13 @@ yarn-error.log*
 # local env files
 .env*.local
 .env
+.price-bot-state.json
+.price-bot.sqlite
+.price-bot.sqlite-*
+.argus-*.json
+.argus-*.txt
+.marketplace-*.json
+logs/
 
 
 # vercel

@@ -1,0 +1,437 @@
+[
+  {
+    "retailer": "amazon",
+    "url": "https://www.amazon.com/s?k=pc+components",
+    "category": "pc-parts",
+    "selectors": {
+      "container": "[data-component-type=\"s-search-result\"]",
+      "title": "h2 span",
+      "price": ".a-price .a-offscreen",
+      "originalPrice": ".a-text-price .a-offscreen",
+      "link": "h2 a",
+      "image": "img.s-image"
+    }
+  },
+  {
+    "retailer": "amazon",
+    "url": "https://www.amazon.com/s?k=gaming+laptop",
+    "category": "gaming-laptops",
+    "selectors": {
+      "container": "[data-component-type=\"s-search-result\"]",
+      "title": "h2 span",
+      "price": ".a-price .a-offscreen",
+      "originalPrice": ".a-text-price .a-offscreen",
+      "link": "h2 a",
+      "image": "img.s-image"
+    }
+  },
+  {
+    "retailer": "bestbuy",
+    "url": "https://www.bestbuy.com/site/electronics/computers-pcs/abcat0500000.c?id=abcat0500000",
+    "category": "computers",
+    "selectors": {
+      "container": ".sku-item",
+      "title": ".sku-header a",
+      "price": ".priceView-customer-price span",
+      "originalPrice": ".pricing-price__regular-price",
+      "link": ".sku-header a",
+      "image": ".product-image"
+    }
+  },
+  {
+    "retailer": "bestbuy",
+    "url": "https://www.bestbuy.com/site/pc-gaming/gaming-desktops/pcmcat287600050002.c?id=pcmcat287600050002",
+    "category": "gaming-desktops",
+    "selectors": {
+      "container": ".sku-item",
+      "title": ".sku-header a",
+      "price": ".priceView-customer-price span",
+      "originalPrice": ".pricing-price__regular-price",
+      "link": ".sku-header a",
+      "image": ".product-image"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/todays-deals",
+    "category": "pc-deals",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Desktop-Graphics-Cards/SubCategory/ID-48",
+    "category": "gpu",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Gaming-Desktops/SubCategory/ID-3742",
+    "category": "gaming-desktops",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Processors-Desktops/SubCategory/ID-343",
+    "category": "cpu",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Internal-SSDs/SubCategory/ID-636",
+    "category": "ssd",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Desktop-Memory/SubCategory/ID-147",
+    "category": "ram",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/Power-Supplies/SubCategory/ID-58",
+    "category": "psu",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/LCD-LED-Monitors/SubCategory/ID-20",
+    "category": "monitors",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "newegg",
+    "url": "https://www.newegg.com/tools/combo-builder/1740",
+    "category": "pc-bundles",
+    "adapter": "newegg",
+    "selectors": {
+      "container": ".item-cell, .item-container",
+      "title": ".item-title",
+      "price": ".price-current",
+      "originalPrice": ".price-was",
+      "link": ".item-title",
+      "image": ".item-img img"
+    }
+  },
+  {
+    "retailer": "microcenter",
+    "url": "https://www.microcenter.com/site/products/computer-parts.aspx",
+    "category": "pc-parts",
+    "selectors": {
+      "container": ".product_wrapper, .product",
+      "title": ".normal h2 a, .product_wrapper h2 a, a.ProductLink",
+      "price": ".price, .sale",
+      "originalPrice": ".original, .was",
+      "link": ".normal h2 a, .product_wrapper h2 a, a.ProductLink",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "microcenter",
+    "url": "https://www.microcenter.com/category/4294967288/laptops-notebooks",
+    "category": "laptops",
+    "selectors": {
+      "container": ".product_wrapper, .product",
+      "title": ".normal h2 a, .product_wrapper h2 a, a.ProductLink",
+      "price": ".price, .sale",
+      "originalPrice": ".original, .was",
+      "link": ".normal h2 a, .product_wrapper h2 a, a.ProductLink",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "walmart",
+    "url": "https://www.walmart.com/search?q=gaming+desktop",
+    "category": "gaming-desktops",
+    "selectors": {
+      "container": "[data-testid=\"item-stack\"]",
+      "title": "[data-automation-id=\"product-title\"]",
+      "price": "[data-automation-id=\"product-price\"]",
+      "originalPrice": "[data-testid=\"list-view\"]",
+      "link": "a[href*=\"/ip/\"]",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "walmart",
+    "url": "https://www.walmart.com/search?q=gaming+laptop",
+    "category": "gaming-laptops",
+    "selectors": {
+      "container": "[data-testid=\"item-stack\"]",
+      "title": "[data-automation-id=\"product-title\"]",
+      "price": "[data-automation-id=\"product-price\"]",
+      "originalPrice": "[data-testid=\"list-view\"]",
+      "link": "a[href*=\"/ip/\"]",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "target",
+    "url": "https://www.target.com/c/electronics/-/N-5xtg6",
+    "category": "electronics",
+    "selectors": {
+      "container": "[data-test=\"product-card\"]",
+      "title": "[data-test=\"product-title\"]",
+      "price": "[data-test=\"current-price\"] span",
+      "originalPrice": "[data-test=\"comparison-price\"]",
+      "link": "[data-test=\"product-title\"]",
+      "image": "[data-test=\"product-image\"] img"
+    }
+  },
+  {
+    "retailer": "costco",
+    "url": "https://www.costco.com/computers.html",
+    "category": "computers",
+    "selectors": {
+      "container": ".product, .product-tile",
+      "title": ".description a, .product-title",
+      "price": ".price, .product-price",
+      "originalPrice": ".list-price, .was-price",
+      "link": ".description a, a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "bhphoto",
+    "url": "https://www.bhphotovideo.com/c/buy/Desktop-Computers/ci/28417",
+    "category": "desktops",
+    "selectors": {
+      "container": "[data-selenium=\"miniProductPageProduct\"], .item",
+      "title": "[data-selenium=\"miniProductPageProductName\"], .itemTitle",
+      "price": "[data-selenium=\"uppedDecimalPriceFirst\"], [data-selenium=\"price\"]",
+      "originalPrice": "[data-selenium=\"strikePrice\"]",
+      "link": "a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "bhphoto",
+    "url": "https://www.bhphotovideo.com/c/buy/Computer-Monitors/ci/6559",
+    "category": "monitors",
+    "selectors": {
+      "container": "[data-selenium=\"miniProductPageProduct\"], .item",
+      "title": "[data-selenium=\"miniProductPageProductName\"], .itemTitle",
+      "price": "[data-selenium=\"uppedDecimalPriceFirst\"], [data-selenium=\"price\"]",
+      "originalPrice": "[data-selenium=\"strikePrice\"]",
+      "link": "a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "adorama",
+    "url": "https://www.adorama.com/l/Computers",
+    "category": "computers",
+    "selectors": {
+      "container": ".item, .product",
+      "title": ".item-details a, .product-name",
+      "price": ".price, .your-price",
+      "originalPrice": ".regular-price, .was-price",
+      "link": ".item-details a, a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "staples",
+    "url": "https://www.staples.com/laptops/cat_CL167289",
+    "category": "laptops",
+    "selectors": {
+      "container": "[data-testid=\"product-card\"], .product-card",
+      "title": "[data-testid=\"product-title\"], .product-title",
+      "price": "[data-testid=\"price\"], .price",
+      "originalPrice": ".list-price, .was-price",
+      "link": "a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "officedepot",
+    "url": "https://www.officedepot.com/a/browse/laptop-computers/N=5+1462020/",
+    "category": "laptops",
+    "selectors": {
+      "container": ".product, .od-product-card",
+      "title": ".product-title, .description a",
+      "price": ".price, .sale-price",
+      "originalPrice": ".was-price, .list-price",
+      "link": "a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "dell",
+    "url": "https://www.dell.com/en-us/shop/deals/pc-and-electronics-deals",
+    "category": "computers",
+    "selectors": {
+      "container": "[data-testid=\"product-card\"], .ps-stack, .product-card",
+      "title": "h3, h2, .ps-title",
+      "price": ".ps-dell-price, [data-testid=\"price\"], .price",
+      "originalPrice": ".ps-market-price, .strike-through",
+      "link": "a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "hp",
+    "url": "https://www.hp.com/us-en/shop/vwa/laptops",
+    "category": "laptops",
+    "selectors": {
+      "container": ".product-tile, .product",
+      "title": ".product-title, h3",
+      "price": ".price, .sale-price",
+      "originalPrice": ".regular-price, .strike",
+      "link": "a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "lenovo",
+    "url": "https://www.lenovo.com/us/en/d/deals/laptops/",
+    "category": "laptops",
+    "selectors": {
+      "container": ".product_item, .product-card, [data-testid=\"product-card\"]",
+      "title": ".product_title, .product-title, h3",
+      "price": ".price, .saleprice, [data-testid=\"price\"]",
+      "originalPrice": ".webprice, .list-price, .strike-through",
+      "link": "a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "asus",
+    "url": "https://shop.asus.com/us/laptops.html",
+    "category": "laptops",
+    "selectors": {
+      "container": ".product-item",
+      "title": ".product-item-link",
+      "price": ".price",
+      "originalPrice": ".old-price",
+      "link": ".product-item-link",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "acer",
+    "url": "https://store.acer.com/en-us/laptops",
+    "category": "laptops",
+    "selectors": {
+      "container": ".product-item",
+      "title": ".product-item-link",
+      "price": ".price",
+      "originalPrice": ".old-price",
+      "link": ".product-item-link",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "corsair",
+    "url": "https://www.corsair.com/us/en/c/gaming-computers",
+    "category": "gaming-desktops",
+    "selectors": {
+      "container": ".product-tile, .product-card",
+      "title": ".product-title, h3",
+      "price": ".price, .product-price",
+      "originalPrice": ".compare-at-price, .was-price",
+      "link": "a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "nzxt",
+    "url": "https://nzxt.com/category/gaming-pcs/build",
+    "category": "gaming-desktops",
+    "selectors": {
+      "container": ".product-card, [data-testid=\"product-card\"]",
+      "title": "h3, .product-title",
+      "price": ".price, [data-testid=\"price\"]",
+      "originalPrice": ".compare-at-price, .was-price",
+      "link": "a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "ibuypower",
+    "url": "https://www.ibuypower.com/store/gaming-pcs",
+    "category": "gaming-desktops",
+    "selectors": {
+      "container": ".product-card, .product",
+      "title": ".product-title, h3",
+      "price": ".price, .sale-price",
+      "originalPrice": ".retail-price, .was-price",
+      "link": "a",
+      "image": "img"
+    }
+  },
+  {
+    "retailer": "cyberpowerpc",
+    "url": "https://www.cyberpowerpc.com/category/gaming-pcs/",
+    "category": "gaming-desktops",
+    "selectors": {
+      "container": ".product, .product-card",
+      "title": ".product-title, h3",
+      "price": ".price, .sale-price",
+      "originalPrice": ".was-price, .regular-price",
+      "link": "a",
+      "image": "img"
+    }
+  }
+]

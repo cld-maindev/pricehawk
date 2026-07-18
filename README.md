@@ -185,6 +185,43 @@ npm run worker
 # Or run specific workers
 npm run worker:validate  # Anomaly validator
 npm run worker:notify    # Notification sender
+npm run worker:discord-price # Simple Discord price-error bot
+```
+
+### Simple Discord Price Bot
+
+For the lightweight version, skip Postgres, Redis, queues, and AI validation. Set `DISCORD_WEBHOOK_URL`, then run:
+
+```bash
+npm run worker:discord-price
+```
+
+The bot scrapes the configured retailer pages, feeds, and optional APIs, uses deterministic price-drop detection, sends compact Discord webhook embeds, and stores price history/dedupe state in `.price-bot.sqlite` when available. Use `config/pc-retailers-active.json` for the productive lean list; `config/pc-retailers.json` keeps the broad research list. Feeds come from `config/pc-feeds.json`; optional API targets come from `config/pc-apis.json`. Static HTML is tried first, then Playwright renders pages that fail or return zero products. Repeatedly empty/failing targets are put on temporary cooldown. Use `PRICE_BOT_TARGETS_FILE` / `PRICE_BOT_FEEDS_FILE` / `PRICE_BOT_APIS_FILE` to point at other JSON files or `PRICE_BOT_TARGETS` to provide an inline selector-based list.
+
+Resale alerts are separate from strict price-error alerts. The resale lanes are `RESALE` for new/sealed PC electronics, `OPENBOX_RESALE` for acceptable open-box PC deals, `TOOL_RESALE` for tool kits/batteries/scanners, and `CAR_RESALE` for local-friendly car gear. The default scoring is conservative and local-first: local resale uses `PRICE_BOT_RESALE_LOCAL_FEE_PERCENT=0`, shipped fallback uses `PRICE_BOT_RESALE_FEE_PERCENT=13.25`, tax uses `PRICE_BOT_RESALE_TAX_PERCENT=8.25`, and shipping buffer only applies to shipped estimates. Each lane must clear profit, margin, and a lane-specific minimum discount before alerting. Open-box/clearance can qualify only for resale lanes; used, damaged, as-is, missing, seller-refurbished, and for-parts listings are rejected.
+
+Additional resale sources are loaded from `config/resale-openbox-retailers.json`, `config/resale-tool-retailers.json`, and `config/resale-car-retailers.json`. Override those with `PRICE_BOT_OPENBOX_TARGETS_FILE`, `PRICE_BOT_TOOL_TARGETS_FILE`, and `PRICE_BOT_CAR_TARGETS_FILE`. Retailer trust/penalty rules load from `config/retailer-reliability.json`.
+
+Buy score combines estimated profit, margin, discount, liquidity/path, condition risk, and optional eBay sold comps. Set `PRICE_BOT_EBAY_COMPS_ENABLED=true` with eBay Marketplace Insights credentials (`EBAY_CLIENT_ID`/`EBAY_CLIENT_SECRET` or `EBAY_ACCESS_TOKEN`) to validate candidates against recent sold listings. Marketplace Insights is a limited-release eBay Buy API; if access is missing or forbidden, the bot logs the issue and continues without comp gating. When comps are enabled and available, candidates without enough sold comps are rejected by default via `PRICE_BOT_EBAY_COMPS_REQUIRE=true`.
+
+Buy decisions are computed after buy score. Alerts can be `WATCH`, `NEEDS_REVIEW`, `READY_TO_BUY`, or `REJECTED`, and Discord shows comp confidence, buy-prep max price, preferred resale venue, decision notes, risk flags, local-only/store-pickup-only hints, and tool kit breakout value when detected. All price-error, resale, and Facebook Marketplace alerts route to `DISCORD_WEBHOOK_URL` so they land in Nova Price Error; lanes remain visible as alert fields, not Discord channels. Purchase automation is intentionally off by default: `PRICE_BOT_BUY_AUTOMATION_ENABLED=false` and `PRICE_BOT_BUY_AUTOMATION_MODE=off`. Future retailer-specific adapters can use `prepare`, `auto_cart`, or `auto_buy`, but only under the configured score, price, spend, and retailer allowlist gates.
+
+Facebook Marketplace Discord pushes use `npm run worker:facebook-marketplace:discord` with `PRICE_BOT_FACEBOOK_MARKETPLACE_RAW_LISTINGS_FILE` when the browser extractor writes raw visible cards. For a quick seeded send/dry-run of the current known candidates, use `PRICE_BOT_FACEBOOK_MARKETPLACE_TEST_SEND=true` and optionally `PRICE_BOT_FACEBOOK_MARKETPLACE_DRY_RUN=true`.
+
+Facebook Marketplace monitoring is browser-only because it depends on the user's logged-in Chrome tab. The read-only scan targets live in `config/facebook-marketplace-searches.json`, and listing text is scored by `src/workers/facebook-marketplace-scorer.ts`. It must only browse/search listings and report candidates; it must never message sellers, click contact buttons, save listings, or make offers.
+
+```bash
+npm run worker:discord-price:status
+npm run worker:discord-price:feedback -- list
+npm run worker:discord-price:feedback -- mark <alert_id> good "solid margin"
+npm run worker:discord-price:feedback -- summary
+npm run worker:facebook-marketplace:self-test
+```
+
+```bash
+PRICE_BOT_DRY_RUN=true npm run worker:discord-price
+PRICE_BOT_TEST_SEND=true npm run worker:discord-price
+PRICE_BOT_SELF_TEST=true npm run worker:discord-price
 ```
 
 ---

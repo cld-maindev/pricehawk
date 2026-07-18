@@ -1,0 +1,66 @@
+[
+  {
+    "retailer": "slickdeals-obd-scanners",
+    "url": "https://slickdeals.net/newsearch.php?q=obd2%20diagnostic%20scanner%20automotive&searcharea=deals&searchin=first&rss=1",
+    "category": "car-diagnostic",
+    "lane": "car",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-dashcam-radar",
+    "url": "https://slickdeals.net/newsearch.php?q=dash%20cam%20radar%20detector&searcharea=deals&searchin=first&rss=1",
+    "category": "car-electronics",
+    "lane": "car",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-uniden-escort-radar",
+    "url": "https://slickdeals.net/newsearch.php?q=uniden%20escort%20radar%20detector%20rd8%20rl7&searcharea=deals&searchin=first&rss=1",
+    "category": "car-electronics",
+    "lane": "car",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-jump-pack",
+    "url": "https://slickdeals.net/newsearch.php?q=jump%20starter%20jump%20pack%20car&searcharea=deals&searchin=first&rss=1",
+    "category": "car-tools",
+    "lane": "car",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-detailing-polisher",
+    "url": "https://slickdeals.net/newsearch.php?q=detailing%20polisher%20car&searcharea=deals&searchin=first&rss=1",
+    "category": "car-detailing",
+    "lane": "car",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-racks-hitches",
+    "url": "https://slickdeals.net/newsearch.php?q=truck%20bed%20cover%20rack%20hitch&searcharea=deals&searchin=first&rss=1",
+    "category": "car-accessories",
+    "lane": "car",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-ceramic-coating",
+    "url": "https://slickdeals.net/newsearch.php?q=ceramic%20coating%20detailing%20car%20polisher&searcharea=deals&searchin=first&rss=1",
+    "category": "car-detailing",
+    "lane": "car",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-car-tuners",
+    "url": "https://slickdeals.net/newsearch.php?q=accessport%20tuner%20car%20performance%20scanner&searcharea=deals&searchin=first&rss=1",
+    "category": "car-electronics",
+    "lane": "car",
+    "kind": "feed",
+    "adapter": "rss"
+  }
+]

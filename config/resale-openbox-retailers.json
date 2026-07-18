@@ -1,0 +1,50 @@
+[
+  {
+    "retailer": "slickdeals-bestbuy-openbox-monitor",
+    "url": "https://slickdeals.net/newsearch.php?q=best%20buy%20open%20box%20monitor&searcharea=deals&searchin=first&rss=1",
+    "category": "openbox-monitor",
+    "lane": "openbox",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-bestbuy-openbox-laptop",
+    "url": "https://slickdeals.net/newsearch.php?q=best%20buy%20open%20box%20gaming%20laptop&searcharea=deals&searchin=first&rss=1",
+    "category": "openbox-gaming-laptop",
+    "lane": "openbox",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-microcenter-openbox",
+    "url": "https://slickdeals.net/newsearch.php?q=micro%20center%20open%20box&searcharea=deals&searchin=first&rss=1",
+    "category": "openbox-pc",
+    "lane": "openbox",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-amazon-warehouse-pc",
+    "url": "https://slickdeals.net/newsearch.php?q=amazon%20warehouse%20monitor%20laptop%20ssd%20gpu&searcharea=deals&searchin=first&rss=1",
+    "category": "openbox-pc",
+    "lane": "openbox",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-newegg-openbox",
+    "url": "https://slickdeals.net/newsearch.php?q=newegg%20open%20box%20gpu%20monitor%20laptop&searcharea=deals&searchin=first&rss=1",
+    "category": "openbox-pc",
+    "lane": "openbox",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-bh-adorama-openbox",
+    "url": "https://slickdeals.net/newsearch.php?q=b%26h%20adorama%20open%20box%20monitor%20laptop&searcharea=deals&searchin=first&rss=1",
+    "category": "openbox-pc",
+    "lane": "openbox",
+    "kind": "feed",
+    "adapter": "rss"
+  }
+]

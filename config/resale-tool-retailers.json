@@ -1,0 +1,58 @@
+[
+  {
+    "retailer": "slickdeals-milwaukee-tools",
+    "url": "https://slickdeals.net/newsearch.php?q=milwaukee%20tool%20battery%20charger%20combo&searcharea=deals&searchin=first&rss=1",
+    "category": "tools",
+    "lane": "tool",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-dewalt-tools",
+    "url": "https://slickdeals.net/newsearch.php?q=dewalt%20tool%20battery%20charger%20combo&searcharea=deals&searchin=first&rss=1",
+    "category": "tools",
+    "lane": "tool",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-makita-ryobi-ridgid",
+    "url": "https://slickdeals.net/newsearch.php?q=makita%20ryobi%20ridgid%20tool%20combo&searcharea=deals&searchin=first&rss=1",
+    "category": "tools",
+    "lane": "tool",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-tool-battery",
+    "url": "https://slickdeals.net/newsearch.php?q=tool%20battery%20charger%20kit&searcharea=deals&searchin=first&rss=1",
+    "category": "tools",
+    "lane": "tool",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-home-depot-tools",
+    "url": "https://slickdeals.net/newsearch.php?q=home%20depot%20tool%20combo%20kit&searcharea=deals&searchin=first&rss=1",
+    "category": "tools",
+    "lane": "tool",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-pressure-washer",
+    "url": "https://slickdeals.net/newsearch.php?q=pressure%20washer%20ego%20dewalt%20ryobi%20electric&searcharea=deals&searchin=first&rss=1",
+    "category": "tools",
+    "lane": "tool",
+    "kind": "feed",
+    "adapter": "rss"
+  },
+  {
+    "retailer": "slickdeals-tool-storage",
+    "url": "https://slickdeals.net/newsearch.php?q=milwaukee%20packout%20tool%20storage%20dewalt%20tstak&searcharea=deals&searchin=first&rss=1",
+    "category": "tools",
+    "lane": "tool",
+    "kind": "feed",
+    "adapter": "rss"
+  }
+]
